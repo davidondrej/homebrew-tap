@@ -1,9 +1,10 @@
 class Ffturbo < Formula
   desc "Fast video re-encoding and cutting engine for Apple Silicon"
   homepage "https://github.com/davidondrej/ffturbo"
-  url "https://github.com/davidondrej/ffturbo.git",
-      tag:      "v0.2.0",
-      revision: "8cb21d08d47eb2dee2cdf2e557cef39c6c123f05"
+  url "https://api.github.com/repos/davidondrej/ffturbo/tarball/v0.2.0",
+      headers: ENV["HOMEBREW_GITHUB_API_TOKEN"].to_s.empty? ? [] : ["Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}"]
+  version "0.2.0"
+  sha256 "f4de768f87acb5af67437cffb64b7bbbc9c8dca1e2620f5b84f39513dd8a4dc0"
   license "MIT"
   head "https://github.com/davidondrej/ffturbo.git", branch: "main"
 

@@ -1,10 +1,8 @@
 class Ffturbo < Formula
   desc "Fast video re-encoding and cutting engine for Apple Silicon"
   homepage "https://github.com/davidondrej/ffturbo"
-  token = ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")
-  url "https://api.github.com/repos/davidondrej/ffturbo/tarball/v0.2.0",
-      headers: token.empty? ? [] : ["Authorization: Bearer #{token}"]
-  sha256 "f4de768f87acb5af67437cffb64b7bbbc9c8dca1e2620f5b84f39513dd8a4dc0"
+  url "https://github.com/davidondrej/ffturbo/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "2f2683478879bf4289f436d47fcbd6b1aeb7651da4676da2098702157a6d5f66"
   license "MIT"
   head "https://github.com/davidondrej/ffturbo.git", branch: "main"
 
